@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovereign Uploader</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+    }
+    p, li {
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sovereign Uploader</h1>
+    <p>
+      <strong>Sovereign Uploader</strong> is a personal workflow automation tool built and operated by
+      <strong>Abel Dossa</strong> to manage authorized Google Workspace accounts.
+    </p>
+    <p>
+      When explicitly authorized by the account owner via Google OAuth 2.0, it assists with personal productivity
+      and content workflows across:
+    </p>
+    <ul>
+      <li>Google Calendar (reading and scheduling events)</li>
+      <li>Gmail (reading, organizing, and sending authorized messages)</li>
+      <li>Google Drive, Docs, and Sheets (read-only access to user files)</li>
+      <li>Google Tasks (managing task lists and tasks)</li>
+      <li>YouTube (read-only channel and analytics lookup)</li>
+    </ul>
+    <p>
+      This application is for personal and private account administration and is not offered as a public commercial service.
+    </p>
+    <div class="footer">
+      <p>
+        <a href="./privacy.html">Privacy Policy</a> &middot;
+        Contact: <a href="mailto:cybocrime@gmail.com">cybocrime@gmail.com</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>
